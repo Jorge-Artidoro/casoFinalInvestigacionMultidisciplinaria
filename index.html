@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Call-Outs: IA en Evaluación Docente - Diagnóstico y Gobernanza</title>
+    <!-- Google Fonts: Outfit, Inter y Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;700;850&family=Montserrat:wght@500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Contenedor Principal de la Presentación -->
+    <div class="presentation-container">
+        
+        <!-- Barra de Progreso Superior -->
+        <div class="progress-bar-container">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <!-- Indicador de Diapositiva Flotante -->
+        <div class="slide-indicator" id="slideIndicator">1 / 9</div>
+
+        <!-- Capa SVG para las Líneas Conectoras Dinámicas -->
+        <svg class="connector-svg" id="connectorSvg">
+            <!-- Las líneas y los anillos se inyectarán dinámicamente con JS -->
+        </svg>
+
+        <!-- Slides Wrapper -->
+        <div class="slides-wrapper" id="slidesWrapper">
+            
+            <!-- Slide 1: Portada (USO DE IA EN LA EVALUACIÓN Y LA RETROALIMENTACIÓN) -->
+            <div class="slide active" id="slide-1" data-notes="Esta presentación aborda el estudio de caso del Doctorado en Educación de la Universidad de Concepción. Analizaremos bajo una perspectiva ética y disciplinar el fenómeno de la adopción desregulada de la IA en la retroalimentación docente, bajo la premisa de que cuando la IA responde sin supervisión humana, nadie corrige los errores pedagógicos.">
+                <div class="slide-center slide-cover">
+                    <h1 class="cover-title">Uso de inteligencia artificial en la evaluación y la retroalimentación</h1>
+                    <p class="cover-subtitle">Cuando la IA responde, pero nadie corrige</p>
+                    <div class="cover-meta">
+                        <p class="meta-line">Estudio de caso · Universidad de Concepción · Facultad de Educación · Doctorado en Educación</p>
+                        <p class="meta-line expositor-line">Expone: Jorge Cuevas · Investigación Disciplinar I</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: Problemas y Tensiones del Caso (10 Call-Outs Estructurados) -->
+            <div class="slide" id="slide-2" data-notes="Utilizando como eje de análisis el caso de estudio, evaluaremos las tensiones pedagógicas y éticas existentes entre la adopción tecnológica automatizada, la privacidad de los datos, el deterioro del agenciamiento estudiantil, la desmotivación, el conductismo operante, la disrupción de organizadores previos y la pérdida de la mediación formativa genuina.">
+                <div class="slide-center">
+                    <h2>Tensiones del Caso</h2>
+                    <p class="slide-subtitle">Diagnóstico de Vulneraciones y Mediación</p>
+                </div>
+                <!-- Callout 1: Top-Left -->
+                <div class="callout" id="c2-1" data-align="tl" style="top: 7%; left: 4%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Privacidad y Derechos</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Vulneración de privacidad y derechos digitales</span>
+                        </div>
+                        <div class="callout-ref">Díaz Pérez & Barrios Tao, 2025; Martínez, 2014; Cova, 2022</div>
+                    </div>
+                </div>
+                <!-- Callout 2: Top-Right -->
+                <div class="callout" id="c2-2" data-align="tr" style="top: 7%; right: 4%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Delegación del Juicio</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Delegación del juicio y sesgo de automatización</span>
+                        </div>
+                        <div class="callout-ref">Romeo & Conti, 2025; Tian & Zhang, 2025; Sidra & Mason, 2026; Buçinca et al., 2021</div>
+                    </div>
+                </div>
+                <!-- Callout 3: Top-Center -->
+                <div class="callout" id="c2-3" data-align="tc" style="top: 5%; left: 50%; transform: translateX(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Tensión Estructural</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Tensión estructural y ética en la evaluación</span>
+                        </div>
+                        <div class="callout-ref">San Martín Ulloa et al., 2020; Valdés, 2025; Sisto, 2019</div>
+                    </div>
+                </div>
+                <!-- Callout 4: Upper-Mid-Left -->
+                <div class="callout" id="c2-4" data-align="l" style="top: 28%; left: 2%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Carencia Formativa</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Alucinaciones e impedimento de aprendizaje significativo</span>
+                        </div>
+                        <div class="callout-ref">Gagné, 1977; Ausubel et al., 1978 en Arancibia et al., 2008; Gan et al., 2021; Bender et al., 2021; Hicks et al., 2024</div>
+                    </div>
+                </div>
+                <!-- Callout 5: Upper-Mid-Right -->
+                <div class="callout" id="c2-5" data-align="r" style="top: 28%; right: 2%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Aprendizaje Significativo</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Disrupción de Organizadores Previos e interferencia</span>
+                        </div>
+                        <div class="callout-ref">Ausubel, 1968</div>
+                    </div>
+                </div>
+                <!-- Callout 6: Lower-Mid-Left -->
+                <div class="callout" id="c2-6" data-align="l" style="top: 50%; left: 2%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Conductismo Operante</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Ruptura de la Contingencia de Reforzamiento</span>
+                        </div>
+                        <div class="callout-ref">B.F. Skinner, 1953</div>
+                    </div>
+                </div>
+                <!-- Callout 7: Lower-Mid-Right -->
+                <div class="callout" id="c2-7" data-align="r" style="top: 50%; right: 2%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Cognitiva Social</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Aprendizaje vicario y modelado disfuncional</span>
+                        </div>
+                        <div class="callout-ref">Bandura, 1986</div>
+                    </div>
+                </div>
+                <!-- Callout 8: Bottom-Left -->
+                <div class="callout" id="c2-8" data-align="bl" style="bottom: 18%; left: 4%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Desmotivación</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Desesperanza aprendida y deterioro del agenciamiento</span>
+                        </div>
+                        <div class="callout-ref">Boekaerts, 1988; Bandura, 1977; Schunk, 1997 en Arancibia et al., 2008; Kluger & DeNisi, 1996; Zimmerman, 2008</div>
+                    </div>
+                </div>
+                <!-- Callout 9: Bottom-Right -->
+                <div class="callout" id="c2-9" data-align="br" style="bottom: 18%; right: 4%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Quiebre Humanista</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Ruptura de la relación facilitadora y clima de diálogo</span>
+                        </div>
+                        <div class="callout-ref">Rogers, 1969; González, 2004; Freire, 1970; Bourdieu & Passeron, 1977</div>
+                    </div>
+                </div>
+                <!-- Callout 10: Mid-Bottom Center -->
+                <div class="callout" id="c2-10" data-align="bc" style="bottom: 15%; left: 50%; transform: translateX(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Abandono de Mediación</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Pérdida de andamiaje en ZDP y Aprendizaje por Indagación</span>
+                        </div>
+                        <div class="callout-ref">Vygotsky, 1979; Feuerstein, 1980; Pedaste et al., 2015</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: El Problema: Delegación del Juicio Pedagógico -->
+            <div class="slide" id="slide-3" data-notes="El problema principal radica en la automatización sin supervisión profesional, lo que causa la pérdida de la mediación pedagógica genuina. Al delegar la evaluación en algoritmos, se genera un divorcio entre el proceso formativo y el aprendizaje real del estudiante, debilitando la relación pedagógica tradicional teorizada por clásicos como Sadler.">
+                <div class="slide-center">
+                    <h2>El Problema: Juicio Pedagógico</h2>
+                    <p class="slide-subtitle">La delegación del quehacer docente</p>
+                </div>
+                <div class="callout" id="c3-1" data-align="tl" style="top: 10%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Falla Crítica</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Automatización sin supervisión profesional</span>
+                        </div>
+                        <div class="callout-ref">Acevedo et al., 2024</div>
+                    </div>
+                </div>
+                <div class="callout" id="c3-2" data-align="tr" style="top: 10%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Pérdida</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Pérdida de la mediación pedagógica</span>
+                        </div>
+                        <div class="callout-ref">EducarChile, 2023</div>
+                    </div>
+                </div>
+                <div class="callout" id="c3-3" data-align="bl" style="bottom: 20%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Divorcio</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Evaluación desvinculada del aprendizaje</span>
+                        </div>
+                        <div class="callout-ref">Sadler, 1989</div>
+                    </div>
+                </div>
+                <div class="callout" id="c3-4" data-align="br" style="bottom: 20%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Juicio</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Decisiones formativas automatizadas</span>
+                        </div>
+                        <div class="callout-ref">Acevedo et al., 2024</div>
+                    </div>
+                </div>
+                <div class="callout" id="c3-5" data-align="l" style="top: 45%; left: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Patrón</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Devoluciones repetidas palabra por palabra</span>
+                        </div>
+                        <div class="callout-ref">EducarChile, 2023</div>
+                    </div>
+                </div>
+                <div class="callout" id="c3-6" data-align="r" style="top: 45%; right: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Evaluación</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Errores evidentes calificados con notas altas</span>
+                        </div>
+                        <div class="callout-ref">Sadler, 1989</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Vulneración Sistémica de Derechos Estudiantiles -->
+            <div class="slide" id="slide-4" data-notes="El uso irresponsable de la IA comete una vulneración sistémica de los derechos de los alumnos. Infringe la Ley de Educación Superior respecto a evaluaciones justas y válidas, no proporciona transparencia ni explicabilidad algorítmica, y expone datos personales sin el debido consentimiento informado, contraviniendo marcos éticos globales.">
+                <div class="slide-center">
+                    <h2>Vulneración Sistémica de Derechos</h2>
+                    <p class="slide-subtitle">Marco normativo y regulaciones éticas</p>
+                </div>
+                <div class="callout" id="c4-1" data-align="tl" style="top: 10%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Invalidez</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Evaluación injusta y carente de validez</span>
+                        </div>
+                        <div class="callout-ref">Ley N.º 21.091, 2018</div>
+                    </div>
+                </div>
+                <div class="callout" id="c4-2" data-align="tr" style="top: 10%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Opacidad</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Falta de transparencia y explicabilidad</span>
+                        </div>
+                        <div class="callout-ref">Floridi & Cowls, 2019</div>
+                    </div>
+                </div>
+                <div class="callout" id="c4-3" data-align="bl" style="bottom: 20%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Privacidad</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Datos personales expuestos sin consentimiento</span>
+                        </div>
+                        <div class="callout-ref">Ley N.º 21.719, 2024</div>
+                    </div>
+                </div>
+                <div class="callout" id="c4-4" data-align="br" style="bottom: 20%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Sesgos</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Riesgo inminente de sesgo en calificaciones</span>
+                        </div>
+                        <div class="callout-ref">Floridi & Cowls, 2019</div>
+                    </div>
+                </div>
+                <div class="callout" id="c4-5" data-align="l" style="top: 45%; left: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Debido Proceso</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Vulneración del debido proceso evaluativo</span>
+                        </div>
+                        <div class="callout-ref">Ley N.º 21.091, 2018</div>
+                    </div>
+                </div>
+                <div class="callout" id="c4-6" data-align="r" style="top: 45%; right: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Transparencia</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Uso descubierto por rumor y no oficialidad</span>
+                        </div>
+                        <div class="callout-ref">Floridi & Cowls, 2019</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Plan de Acción: Indagación Basada en Evidencia -->
+            <div class="slide" id="slide-5" data-notes="Para abordar el problema, proponemos un plan de acción basado en el ciclo de indagación de Pedaste. Esto contempla transformar las sospechas iniciales en datos objetivos mediante análisis comparativos de los comentarios de la IA, para luego proceder a un escalamiento institucional respetuoso y justificado.">
+                <div class="slide-center">
+                    <h2>Plan de Acción: Indagación</h2>
+                    <p class="slide-subtitle">Metodología de indagación científica (Pedaste et al., 2015)</p>
+                </div>
+                
+                <div class="carousel-container">
+                    <div class="callout carousel-card" id="c5-1">
+                        <div class="callout-content">
+                            <div class="phase-title">Fase Orientación</div>
+                            <div class="phase-number">1</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Definir el problema central de feedback genéricos</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c5-2">
+                        <div class="callout-content">
+                            <div class="phase-title">Fase Hipótesis</div>
+                            <div class="phase-number">2</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Respuestas de IA no son revisadas por docente</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c5-3">
+                        <div class="callout-content">
+                            <div class="phase-title">Fase Evidencia</div>
+                            <div class="phase-number">3</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Recopilar y comparar trabajos con errores intencionales</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c5-4">
+                        <div class="callout-content">
+                            <div class="phase-title">Fase Conclusión</div>
+                            <div class="phase-number">4</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Documentar errores y respaldos del impacto</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c5-5">
+                        <div class="callout-content">
+                            <div class="phase-title">Fase Discusión</div>
+                            <div class="phase-number">5</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Diálogo directo con profesora previo a canales formales</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Límite Ético: Apoyo vs. Sustitución -->
+            <div class="slide" id="slide-6" data-notes="El límite ético fundamental establece que la IA debe actuar como un recurso de apoyo y nunca sustituir al docente. Mantener al humano en el bucle es un requisito ineludible, pues la responsabilidad última del diseño evaluativo y de la retroalimentación es indelegable por su naturaleza moral y formativa.">
+                <div class="slide-center">
+                    <h2>Límite Ético: Apoyo vs. Sustitución</h2>
+                    <p class="slide-subtitle">Ninguno de los actos descritos en ese listado representa un uso de la Inteligencia Artificial (IA) como "apoyo a la labor docente"</p>
+                </div>
+                <!-- Callout 1: Juicio Profesional -->
+                <div class="callout" id="c6-1" data-align="tl" style="top: 10%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Juicio Profesional</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Principio ético de "humano en el bucle" ante IA como evaluador</span>
+                        </div>
+                        <div class="callout-ref">Muñoz, 2025; Gallent-Torres et al., 2023</div>
+                    </div>
+                </div>
+                <!-- Callout 2: Supervisión Humana -->
+                <div class="callout" id="c6-2" data-align="tr" style="top: 10%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Supervisión Humana</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Confianza ciega en algoritmos quebranta estándar de IA Confiable</span>
+                        </div>
+                        <div class="callout-ref">AI HLEG, 2019; UNESCO, 2021</div>
+                    </div>
+                </div>
+                <!-- Callout 3: Evaluación Injusta -->
+                <div class="callout" id="c6-3" data-align="l" style="top: 45%; left: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Evaluación Injusta</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Transgresión del derecho a explicación clara y trazable</span>
+                        </div>
+                        <div class="callout-ref">Floridi & Cowls, 2019; Sadler, 1989</div>
+                    </div>
+                </div>
+                <!-- Callout 4: Retroalimentación -->
+                <div class="callout" id="c6-4" data-align="r" style="top: 45%; right: 3%; transform: translateY(-50%);">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Retroalimentación</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Devoluciones genéricas destruyen propósito y generan vacíos</span>
+                        </div>
+                        <div class="callout-ref">Alghamdi y Alghizzi, 2025; Hattie & Timperley, 2007</div>
+                    </div>
+                </div>
+                <!-- Callout 5: Deshumanización -->
+                <div class="callout" id="c6-5" data-align="bl" style="bottom: 20%; left: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Deshumanización</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Reducción de relación erosiona vínculo y empatía docente</span>
+                        </div>
+                        <div class="callout-ref">Llanos Torrico, 2025; Mpolomoka, 2025</div>
+                    </div>
+                </div>
+                <!-- Callout 6: Privacidad y Datos -->
+                <div class="callout" id="c6-6" data-align="br" style="bottom: 20%; right: 5%;">
+                    <div class="callout-content">
+                        <div class="callout-main-text">Privacidad y Datos</div>
+                        <div class="callout-sub-box">
+                            <span class="callout-sub-text">Carga de trabajos sin consentimiento transgrede gobernanza</span>
+                        </div>
+                        <div class="callout-ref">Alario-Hoyos y Morales-Chan, 2024; Ley N.º 21.719</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Protocolo Institucional de Gobernanza IA -->
+            <div class="slide" id="slide-7" data-notes="Proponemos una política formal de gobernanza que regule el uso de la IA en la institución. Se requiere transparencia en el uso de algoritmos, supervisión humana obligatoria en las evaluaciones, consentimiento informado, rediseño de evaluaciones, y canales de apelación para resguardar la equidad académica y la calidad formativa.">
+                <div class="slide-center">
+                    <h2>Política institucional sobre el uso ético de la IA en el proceso formativo.</h2>
+                </div>
+
+                <div class="wheel-presentation-layout">
+                    <!-- Columna Izquierda: Rueda de Opciones -->
+                    <div class="wheel-left-column">
+                        <div class="option-wheel-wrapper">
+                            <div class="option-wheel" id="optionWheel" role="listbox" tabIndex="0" aria-label="Lineamientos Éticos de IA">
+                                <div class="option-wheel__item option-wheel__item--selected" role="option" data-index="0">Transparencia y divulgación</div>
+                                <div class="option-wheel__item" role="option" data-index="1">Aviso previo y consentimiento</div>
+                                <div class="option-wheel__item" role="option" data-index="2">Revisión humana obligatoria</div>
+                                <div class="option-wheel__item" role="option" data-index="3">Garantía y Apelación</div>
+                                <div class="option-wheel__item" role="option" data-index="4">Estándares institucionales</div>
+                                <div class="option-wheel__item" role="option" data-index="5">Rediseño de la evaluación</div>
+                                <div class="option-wheel__item" role="option" data-index="6">Capacitación académica</div>
+                                <div class="option-wheel__item" role="option" data-index="7">Protección del conocimiento</div>
+                                <div class="option-wheel__item" role="option" data-index="8">Flujos de retroalimentación</div>
+                                <div class="option-wheel__item" role="option" data-index="9">Implementación y monitoreo</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Tarjeta de Detalles -->
+                    <div class="wheel-right-column">
+                        <div class="wheel-description-card" id="wheelDescriptionCard">
+                            <div class="description-badge" id="wheelDescBadge">[Ética]</div>
+                            <div class="description-text-box">
+                                <p class="description-explanation" id="wheelDescExplanation">Informar a los estudiantes sobre el uso de IA en las evaluaciones y exigir el etiquetado de los contenidos generados para garantizar la transparencia algorítmica y la confianza de los usuarios.</p>
+                            </div>
+                            <div class="description-ref" id="wheelDescRef">Gallent-Torres et al., 2023; UNESCO, 2024</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Impacto Formativo: Erosión del Vínculo Pedagógico (Bento Box Grid) -->
+            <div class="slide" id="slide-8" data-notes="El impacto formativo es severo en la carrera de Pedagogía en Inglés. Analizamos las consecuencias teóricas bajo los modelos de TPACK, PICRAT, Mente Extendida, Negociación de Significados de Long, Producción Comprensible de Swain y Ego Lingüístico de Brown, sumados al filtro afectivo de Krashen, andamiaje de Vygotsky e identidad docente de Zimmerman.">
+                <div class="slide-center">
+                    <h2>Impacto Formativo: Vínculo Pedagógico</h2>
+                    <p class="slide-subtitle">Consecuencias en la formación inicial docente</p>
+                </div>
+                
+                <div class="bento-grid-container">
+                    <!-- Row 1: 4 Cards -->
+                    <div class="callout" id="c8-1" data-align="tl" style="grid-row: 1; grid-column: 1;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Personalización (TPACK)</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Homogeneización del aprendizaje e integración deficiente</span>
+                            </div>
+                            <div class="callout-ref">Mishra y Koehler, 2006</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-2" data-align="tc" style="grid-row: 1; grid-column: 2;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Personalización (PICRAT)</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Uso de reemplazo tecnológico no supervisado</span>
+                            </div>
+                            <div class="callout-ref">Kimmons, Graham y West, 2020</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-3" data-align="tc" style="grid-row: 1; grid-column: 3;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Mente Extendida</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Pérdida del control consciente y del juicio pedagógico</span>
+                            </div>
+                            <div class="callout-ref">Clark y Chalmers, 1998</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-4" data-align="tr" style="grid-row: 1; grid-column: 4;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Ego Lingüístico</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Falta de un entorno comunicativo seguro para el aprendiz</span>
+                            </div>
+                            <div class="callout-ref">Brown, 2025</div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: 2 Cards (Flanking Center Title space) -->
+                    <div class="callout" id="c8-5" data-align="l" style="grid-row: 2; grid-column: 1;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Interacción (Long)</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Ausencia de negociación de significado en interacciones</span>
+                            </div>
+                            <div class="callout-ref">Long, 1981</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-6" data-align="r" style="grid-row: 2; grid-column: 4;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Producción (Swain)</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Eliminación de la corrección forzada y toma de conciencia</span>
+                            </div>
+                            <div class="callout-ref">Swain, 1985</div>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: 2 Cards (Flanking Center Title space) -->
+                    <div class="callout" id="c8-7" data-align="l" style="grid-row: 3; grid-column: 1;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Filtro Afectivo</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Elevación del filtro afectivo del estudiante</span>
+                            </div>
+                            <div class="callout-ref">Krashen, 1982</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-8" data-align="r" style="grid-row: 3; grid-column: 4;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Ausencia de Empatía</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Ausencia de empatía en retroalimentación docente</span>
+                            </div>
+                            <div class="callout-ref">Krashen, 1982</div>
+                        </div>
+                    </div>
+
+                    <!-- Row 4: 3 Cards (Col 2-3 Spanned for balance) -->
+                    <div class="callout" id="c8-9" data-align="bl" style="grid-row: 4; grid-column: 1;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Andamiaje</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Ruptura del andamiaje y la autorregulación</span>
+                            </div>
+                            <div class="callout-ref">Vygotsky, 1978</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-10" data-align="bc" style="grid-row: 4; grid-column: 2 / 4;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Identidad Docente</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Daño grave a la futura identidad docente del educador en formación</span>
+                            </div>
+                            <div class="callout-ref">Zimmerman, 2002</div>
+                        </div>
+                    </div>
+                    <div class="callout" id="c8-11" data-align="br" style="grid-row: 4; grid-column: 4;">
+                        <div class="callout-content">
+                            <div class="callout-main-text">Autoevaluación</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Sin retroalimentación específica no hay autotrabajo</span>
+                            </div>
+                            <div class="callout-ref">Zimmerman, 2002</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Conclusión -->
+            <div class="slide" id="slide-9" data-notes="La sustitución de la interacción humana por procesamiento algorítmico fragmenta las tres condiciones esenciales para el aprendizaje significativo: cognitivas (andamiaje), afectivas (confianza e identidad) y sociales (negociación de significado).">
+                <div class="slide-center">
+                    <h2>CONCLUSIÓN</h2>
+                    <p class="slide-subtitle">La sustitución de interacción humana por procesamiento algorítmico fragmenta las tres condiciones esenciales para aprendizaje significativo:</p>
+                </div>
+                
+                <div class="carousel-container">
+                    <div class="callout carousel-card" id="c9-1">
+                        <div class="callout-content">
+                            <div class="phase-title">Cognitivas</div>
+                            <div class="phase-number">1</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Andamiaje y Zona de Desarrollo Próximo</span>
+                            </div>
+                            <div class="callout-ref">Jerome Bruner, 1966; Wood, Bruner & Ross, 1976; Lev Vygotsky, 1978</div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c9-2">
+                        <div class="callout-content">
+                            <div class="phase-title">Afectivas</div>
+                            <div class="phase-number">2</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Confianza, Motivación, Identidad y Autorregulación</span>
+                            </div>
+                            <div class="callout-ref">Stephen Krashen, 1985; Carol Dweck, 2006; Douglas Brown, 2025; Barry Zimmerman, 2002</div>
+                        </div>
+                    </div>
+                    <div class="callout carousel-card" id="c9-3">
+                        <div class="callout-content">
+                            <div class="phase-title">Sociales</div>
+                            <div class="phase-number">3</div>
+                            <div class="callout-sub-box">
+                                <span class="callout-sub-text">Negociación de Significado y Comunidad de Práctica</span>
+                            </div>
+                            <div class="callout-ref">Michael Long, 1996; Etienne Wenger, 1998</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Botones de Navegación Lateral -->
+        <button class="nav-btn nav-prev" id="prevBtn" aria-label="Diapositiva Anterior">
+            <svg viewBox="0 0 24 24"><path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg>
+        </button>
+        <button class="nav-btn nav-next" id="nextBtn" aria-label="Diapositiva Siguiente">
+            <svg viewBox="0 0 24 24"><path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg>
+        </button>
+
+        <!-- Paginación de Puntos Inferior -->
+        <div class="dots-navigation" id="dotsNavigation"></div>
+
+    </div>
+
+    <!-- Script de Interactividad -->
+    <script src="script.js"></script>
+</body>
+</html>
